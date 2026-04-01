@@ -1,0 +1,39 @@
+Metadata-Version: 2.4
+Name: kydon_gpt
+Version: 0.0.1
+Summary: A PyTorch-based GPT model implementation with configurable architecture
+Author-email: Kydon <2510103052@mails.szu.edu.cn>
+Maintainer-email: Kydon <2510103052@mails.szu.edu.cn>
+License: MIT
+Project-URL: Homepage, https://github.com/yourusername/kydon-gpt
+Project-URL: Documentation, https://kydon-gpt.readthedocs.io
+Project-URL: Repository, https://github.com/yourusername/kydon-gpt
+Project-URL: Bug Tracker, https://github.com/yourusername/kydon-gpt/issues
+Keywords: gpt,transformer,deep-learning,pytorch,language-model,attention,machine-learning,neural-network
+Classifier: Development Status :: 3 - Alpha
+Classifier: Intended Audience :: Developers
+Classifier: Intended Audience :: Science/Research
+Classifier: License :: OSI Approved :: MIT License
+Classifier: Operating System :: OS Independent
+Classifier: Programming Language :: Python :: 3
+Classifier: Programming Language :: Python :: 3.8
+Classifier: Programming Language :: Python :: 3.9
+Classifier: Programming Language :: Python :: 3.10
+Classifier: Programming Language :: Python :: 3.11
+Classifier: Programming Language :: Python :: 3.12
+Classifier: Topic :: Scientific/Engineering :: Artificial Intelligence
+Requires-Python: >=3.8
+Description-Content-Type: text/markdown
+License-File: LICENSE
+Requires-Dist: transformers>=4.20.0
+Provides-Extra: dev
+Requires-Dist: pytest>=7.0.0; extra == "dev"
+Requires-Dist: pytest-cov>=4.0.0; extra == "dev"
+Requires-Dist: black>=23.0.0; extra == "dev"
+Requires-Dist: flake8>=6.0.0; extra == "dev"
+Provides-Extra: docs
+Requires-Dist: sphinx>=6.0.0; extra == "docs"
+Requires-Dist: sphinx-rtd-theme>=1.2.0; extra == "docs"
+Dynamic: license-file
+
+1.请用户自行下载对应版本的torch
