@@ -13,3 +13,4 @@ twine upload dist/*
 
 # 说明
 1.请用户自行下载对应版本的torch
+2.您可以在这里获取对应的源码：https://github.com/Kydon-ai/kydon_gpt 
